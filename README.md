@@ -21,7 +21,9 @@ A modern Android Expense Tracker application built using Java, MVVM Architecture
 
 ## Screenshots
 
-> Add screenshots of the main dashboard and transaction form here.
+<img width="335" height="590" alt="image" src="https://github.com/user-attachments/assets/b62cd4ee-7405-4c89-bc78-499475d0a6b8" />
+<img width="333" height="587" alt="image" src="https://github.com/user-attachments/assets/227d6467-c35e-462f-8c37-afe0de3e0486" />
+
 
 ---
 
